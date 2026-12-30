@@ -12,17 +12,17 @@ Working remotely for a U.S. immigration law firm introduced me to billing and cl
 
 ## What I’m building
 
-### 🇳🇱 Praat · Learning Dutch through everyday conversation
+### Praat · Learning Dutch through everyday conversation
 
 I’m building Praat for my own Dutch studies. I want to close the gap between recognizing a phrase in a lesson and being able to say it out loud when I need it. That’s why I’m developing the lessons and speaking practice together. Being both the learner and the person building the tool means I get to test it every time I study.
 
-### 🧶 Mariben · My crochet brand
+### Mariben · My crochet brand
 
 Mariben is my crochet brand, where entrepreneurship, creativity and technology come together.
 
 I manage every aspect of the brand’s digital presence, from building the online store to planning marketing campaigns, creating content and shaping the customer experience. I work with AI agents to put those pieces together. One example is the [waitlist signup and welcome journey](https://github.com/marianadiasbatista15-source/marianadiasbatista15-source/blob/main/mariben.md), where the website and the emails need to feel like one conversation with the customer.
 
-### 🌍 [Borderless Careers](https://github.com/marianadiasbatista15-source/marianadiasbatista15-source/blob/main/borderless.md) · A job search tool
+### [Borderless Careers](https://github.com/marianadiasbatista15-source/marianadiasbatista15-source/blob/main/borderless.md) · A job search tool
 
 A job can be listed as “remote” and still be unavailable where you live. That distinction shaped how I designed the filters in Borderless Careers. The tool flags missing information and keeps personal notes separate from the listings, so they’re still there when the feed changes.
 
